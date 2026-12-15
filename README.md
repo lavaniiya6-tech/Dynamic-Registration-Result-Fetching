@@ -70,7 +70,10 @@ For a real public event, run behind a production WSGI server and add appropriate
 Open the deployed site in any modern browser:
 
 
-15 - 12 - 2026.
+
+# Live Presentation
+15 - 12 - 2026 Tuesday
+Youtube Link: 
 BUGS FOUND:
 - user can access admin page ( certificate + list of runners)
 - can't differentiate if runner finish or not
