@@ -73,7 +73,7 @@ Open the deployed site in any modern browser:
 
 # Live Presentation
 15 - 12 - 2026 Tuesday
-Youtube Link: 
+Youtube Link: https://youtu.be/KAJRxreFHWg?is=xvWOIf8XWOjxiJeY
 BUGS FOUND:
 - user can access admin page ( certificate + list of runners)
 - can't differentiate if runner finish or not
