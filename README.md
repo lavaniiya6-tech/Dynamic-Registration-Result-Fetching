@@ -68,3 +68,14 @@ These are teaching models implemented in application code. They do not control o
 For a real public event, run behind a production WSGI server and add appropriate authentication, backups, and deployment configuration.
 
 Open the deployed site in any modern browser:
+
+
+15 - 12 - 2026.
+BUGS FOUND:
+- user can access admin page ( certificate + list of runners)
+- can't differentiate if runner finish or not
+
+SOLUTIONS :
+- login page (runner & admin)
+- get data from other groups to identify if runner finish race or not
+- only admin has access to list of runners & certificate (before event finish)
